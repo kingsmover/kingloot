@@ -2,7 +2,6 @@
 
 Fast, local **GTFOBins** lookup and privilege-escalation enumeration for CTFs · straight from your terminal, no browser required.
 
-Companion tool to [kingshells](#).
 
 ## Why
 
