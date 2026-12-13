@@ -1,0 +1,18 @@
+# kingloot's own runtime data, if ever tested from inside the repo
+.kingloot/
+gtfobins/
+*.pyc
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Shellcheck / local test artifacts
+*.log
